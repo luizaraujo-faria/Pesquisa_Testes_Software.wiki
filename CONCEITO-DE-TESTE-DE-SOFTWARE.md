@@ -1,4 +1,4 @@
-2 CONCEITO DE TESTE DE SOFTWARE
+# 2 CONCEITO DE TESTE DE SOFTWARE
 
 O teste de software pode ser definido como o processo de execução de um sistema ou de parte dele com a finalidade de avaliar se o seu comportamento está de acordo com o que foi especificado, identificando defeitos antes que o produto chegue ao usuário final. Trata-se de uma atividade que envolve tanto a verificação, isto é, a confirmação de que o software foi construído corretamente segundo suas especificações, quanto a validação, que confirma se o software atende de fato às necessidades para as quais foi criado.
 De acordo com essa perspectiva, o teste não deve ser compreendido apenas como a busca por erros, mas como um processo contínuo de avaliação da qualidade, aplicado desde as fases iniciais do desenvolvimento até a entrega e manutenção do sistema. Quanto mais cedo um defeito é identificado, menor tende a ser o custo e o esforço necessários para corrigi-lo.
