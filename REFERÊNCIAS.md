@@ -1,4 +1,4 @@
-# ## 6 REFERÊNCIAS
+# 6 REFERÊNCIAS
 
 APIDOG. Tipos de Teste: Principais Métodos que Todo Desenvolvedor Deve Conhecer. [S. l.]: Apidog, 2025. Disponível em: https://apidog.com/pt/blog/types-of-testing/. Acesso em: 1 set. 2026.
 
